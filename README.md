@@ -61,7 +61,7 @@ The driver never records file contents, names, command lines or kernel pointers.
 
 ## Use the C++ SDK
 
-Add `SDK/FileTrace.cpp` and `SDK/FileTrace.h` to a Windows C++17 x64 project and link `FltLib.lib`. Demo/evaluation driver source is documented in [driver/README.md](driver/README.md) and is not required to compile the application.
+Add `SDK/FileTrace.cpp` and `SDK/FileTrace.h` to a Windows C++17 x64 project and link `FltLib.lib`. Compiling the application requires only the user-mode SDK. It is not necessary to build the driver to compile the application.
 
 ```cpp
 #include "FileTrace.h"
@@ -90,11 +90,6 @@ int main() {
 
 ## Build and validation
 
-Demo/evaluation driver source is available; see [driver/README.md](driver/README.md) for
-build instructions and separate evaluation-source terms. Those terms apply to
-Titan-authored driver code. Third-party source licenses and existing application/SDK
-licenses remain applicable. Full/commercial implementation and private signing or
-activation material are excluded.
 
 Install Visual Studio 2022 C++ desktop tools, CMake and a Windows SDK, then run:
 

@@ -11,3 +11,4 @@
 *.inf
 *.cat
 *.cab
+/driver/
